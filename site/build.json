@@ -2,7 +2,7 @@
   "schema_version": 1,
   "inputs": {
     ".github/pull_request_template.md": "94b7f3ef5c21b736727f802fdda656a0788dfdead6a59741df5c081c7c3d915c",
-    ".github/workflows/publish.yml": "5514e1000450eb760797f4bbef60c1939b04d25ae663b149346cf03530e5f081",
+    ".github/workflows/publish.yml": "3a673f5be6c616f3e88302d1f3c08c8af762f050d7bb405414c8a18ce394c2c1",
     ".gitignore": "2cb2fd8516040f1d8ca263d9e22e626326f40700e6e2e95f7ce01e0705d0fea7",
     "AGENTS.md": "d60a0e481583213e55bc96ab71d3e4c5574dfa70863361ad9d8e0d7fed34204b",
     "CITATION.cff": "51f37388fa14d524dbb6639ca4b96108bc48e1503a8bb282a71377ce5955c7f9",
