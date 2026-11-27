@@ -1,6 +1,6 @@
 # Публикация и обновление сайта
 
-Площадка проекта: [dorsem/ancient-text-research-kit](https://github.com/dorsem/ancient-text-research-kit). Читательская версия: [GitHub Pages](https://dorsem.github.io/ancient-text-research-kit/). Владелец разрешил публикацию и последующие обновления по мере изменения исследования 5 октября 2026; в тот же день выбраны MIT и CC BY 4.0 для соответствующих собственных материалов.
+Исходники хранятся в [репозитории](https://github.com/dorsem/ancient-text-research-kit). Читательская версия доступна на [GitHub Pages](https://dorsem.github.io/ancient-text-research-kit/). Условия MIT и CC BY 4.0 описаны в [LICENSING.md](../LICENSING.md).
 
 Репозиторий является шаблоном. Другой исследователь может выбрать Use this template, задать новый вопрос и пользоваться тем же протоколом. Ссылки на исходный проект и сведения об авторе в своём экземпляре следует обновить, сохранив необходимую атрибуцию. Pages в новом экземпляре нужно включить в Settings → Pages → GitHub Actions.
 
